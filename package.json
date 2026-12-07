@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-graceful-drain",
+  "version": "1.0.0",
+  "description": "In-flight request counter coordinating zero-dropped-request SIGTERM shutdown drains.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
